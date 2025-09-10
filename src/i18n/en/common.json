@@ -1,0 +1,36 @@
+{
+  "chooseJob": {
+    "title": "Choose Job",
+    "description": "You should choose a job or create one if not listed.",
+    "searchPlaceholder": "Search jobs...",
+    "withoutCert": "Jobs without certificate",
+    "withCert": "Jobs with certificate",
+    "sendRequest": "Send Request",
+    "renotification": "Your request has been received! It will be reviewed soon.",
+    "editjobrequest": "Edit The  Create Job Request ",
+    "writee&p": "write your email and passowrd",
+    "email": "Your Email",
+    "password": "Your Password",
+    "your name": "Your Name ",
+    "phone": "Your Phone Number",
+    "idphoto": "ID Photo ",
+    "certphoto": " Certificate photo ",
+    "createa": "Create Account ",
+
+    "errorcreate": "An error occurred during registration. The user was not recognized.",
+    "errorcreatedata": "An error occurred during registration. Please check your data.",
+    "buttons": {
+      "next": "Next",
+      "create": "Create Job",
+      "edit": "Edit Job",
+      "name": "Job Name",
+      "createnewjob": "Create New Job",
+      "iswithce": "Does It Need a Certificate",
+      "yes": "Yes",
+      "no": "No"
+    },
+    "orDivider": "or",
+    "accountQuestion": "Do you have an account?",
+    "lognIn": "Log In "
+  }
+}
